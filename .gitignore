@@ -1,4 +1,7 @@
 mri-env/
 __pycache__/
-*.pyc 
+*.pyc
 .ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+.venv/
