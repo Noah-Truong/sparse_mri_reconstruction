@@ -1,4 +1,3 @@
-"""Image quality metrics for reconstruction evaluation."""
 
 from __future__ import annotations
 
